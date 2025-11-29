@@ -1,0 +1,27 @@
+.main-app {
+    min-height: 100vh;
+    background: var(--bg-primary);
+    transition: background-color 0.3s ease;
+}
+
+.main-app__content {
+    min-height: calc(100vh - 70px);
+    padding-bottom: 2rem;
+}
+
+/* Smooth transitions for view changes */
+.main-app__content>* {
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
